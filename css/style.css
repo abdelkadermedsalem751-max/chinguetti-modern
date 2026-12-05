@@ -422,7 +422,7 @@ html[lang="ar"] .hero__title { line-height: 1.35; }
 
 /* ============ Footer ============ */
 .footer { background: var(--wood); color: rgba(255,255,255,.8); padding-top: 64px; }
-.footer__grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 40px; }
+.footer__grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; }
 .footer h4 { color: #fff; margin-bottom: 14px; font-size: 1rem; }
 .footer a[hidden] { display: none; }
 .footer a:not(.brand):not(.social__btn) { display: block; padding: 3px 0; transition: color .3s; }
